@@ -53,7 +53,8 @@ final class TestRunWorkerCommandTest extends TestCase
     public function test_command_is_registered(): void
     {
         $this->artisan('list')
-            ->expectsOutputToContain('test:run-worker');
+            ->expectsOutputToContain('test:run-worker')
+            ->assertSuccessful();
     }
 
     public function test_missing_plan_file_returns_failure(): void

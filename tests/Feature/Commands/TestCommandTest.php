@@ -33,7 +33,8 @@ final class TestCommandTest extends TestCase
         config()->set('parallel-test-runner.override_test_command', true);
 
         $this->artisan('list')
-            ->expectsOutputToContain('test:run-sections');
+            ->expectsOutputToContain('test:run-sections')
+            ->assertSuccessful();
     }
 
     public function test_override_routes_to_section_runner(): void

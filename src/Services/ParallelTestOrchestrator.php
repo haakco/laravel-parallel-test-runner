@@ -249,8 +249,7 @@ final class ParallelTestOrchestrator
         return array_all(
             $this->workerProcesses,
             function (WorkerProcessStateData $worker, int $workerId) use (&$allSuccess, $isVerbose): bool {
-                return ! ($worker->status->isRunning()
-                    && ! $this->pollWorker($workerId, $worker, $allSuccess, $isVerbose));
+                return ! $worker->status->isRunning() || $this->pollWorker($workerId, $worker, $allSuccess, $isVerbose);
             },
         );
     }

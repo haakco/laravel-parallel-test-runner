@@ -54,7 +54,8 @@ final class TestRunSectionsCommandTest extends TestCase
     public function test_command_is_registered(): void
     {
         $this->artisan('list')
-            ->expectsOutputToContain('test:run-sections');
+            ->expectsOutputToContain('test:run-sections')
+            ->assertSuccessful();
     }
 
     public function test_worker_role_does_not_publish_top_level_run_directory(): void

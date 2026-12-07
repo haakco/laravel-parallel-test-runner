@@ -22,7 +22,7 @@ class TestRunnerService
 {
     private static ?string $processLogDirectory = null;
 
-    private ?string $logDirectory = null;
+    private ?string $logDirectory;
 
     private bool $publishesTopLevelRunDirectory = false;
 

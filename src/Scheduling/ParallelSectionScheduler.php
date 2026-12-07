@@ -13,7 +13,7 @@ use RuntimeException;
 class ParallelSectionScheduler
 {
     /** @var array<string, float> */
-    private array $historicalWeights = [];
+    private array $historicalWeights;
 
     /** @var array<string, float> */
     private readonly array $weightMultipliers;

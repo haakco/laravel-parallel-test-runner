@@ -33,7 +33,8 @@ final class TestReportValidateCommandTest extends TestCase
     public function test_command_is_registered(): void
     {
         $this->artisan('list')
-            ->expectsOutputToContain('test:report:validate');
+            ->expectsOutputToContain('test:report:validate')
+            ->assertSuccessful();
     }
 
     public function test_validates_good_report(): void

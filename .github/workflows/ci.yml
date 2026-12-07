@@ -95,11 +95,11 @@ jobs:
       matrix:
         include:
           - php: '8.4.28'
-            laravel: '11.*'
-            testbench: '9.*'
-          - php: '8.4.28'
             laravel: '12.*'
             testbench: '10.*'
+          - php: '8.4.28'
+            laravel: '13.*'
+            testbench: '11.*'
 
     services:
       postgres:

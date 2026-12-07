@@ -356,9 +356,7 @@ class TestExecutionOrchestratorService
         }
 
         $this->initializeSectionRun($sections);
-        microtime(true);
         $this->processSections($sections, $logDirectory);
-        microtime(true);
 
         $success = $this->finalizeSectionRun();
 
